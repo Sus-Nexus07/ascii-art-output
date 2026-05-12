@@ -1,3 +1,4 @@
+
 # ASCII Art Output
 
 A command-line tool written in Go that converts text into ASCII art and either prints it to the terminal or writes it to a file using the `--output=` flag.
@@ -232,3 +233,4 @@ All **95 printable ASCII characters** (codes 32–126):
 ## Author
 
 - Richard Obodo
+
